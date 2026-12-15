@@ -33,6 +33,10 @@ return [
         'class' => AuthRepository::class,
         '__construct()' => [
             'minPasswordLength' => $params['klsoft/yii3-cms']['auth']['minPasswordLength'],
+            'minNumberOfUppercaseLettersInPassword' => $params['klsoft/yii3-cms']['auth']['minNumberOfUppercaseLettersInPassword'],
+            'minNumberOfLowercaseLettersInPassword' => $params['klsoft/yii3-cms']['auth']['minNumberOfLowercaseLettersInPassword'],
+            'minNumberOfDigitsInPassword' => $params['klsoft/yii3-cms']['auth']['minNumberOfDigitsInPassword'],
+            'minNumberOfSpecialCharactersInPassword' => $params['klsoft/yii3-cms']['auth']['minNumberOfSpecialCharactersInPassword'],
             'redirectQueryParameterName' => $params['klsoft/yii3-cms']['auth']['redirectQueryParameterName'],
             'layout' => $params['klsoft/yii3-cms']['auth']['layout'],
         ],

@@ -19,14 +19,20 @@ final class ConfigTest extends TestCase
         $this->assertNotNull($yii3CmsParam, "Trying to get  the ['klsoft/yii3-cms'] parameter.");
         $authParam = $yii3CmsParam['auth'];
         $this->assertNotNull($authParam, "Trying to get  the ['klsoft/yii3-cms']['auth'] parameter.");
-        $param = $authParam['routes'];
-        $this->assertNotNull($param, "Trying to get  the ['klsoft/yii3-cms']['auth']['routes'] parameter.");
         $param = $authParam['layout'];
         $this->assertNull($param, "Trying to get  the ['klsoft/yii3-cms']['auth']['layout'] parameter.");
         $param = $authParam['redirectQueryParameterName'];
         $this->assertSame('redirect_uri', $param, "Trying to get  the ['klsoft/yii3-cms']['auth']['redirectQueryParameterName'] parameter.");
         $param = $authParam['minPasswordLength'];
-        $this->assertSame(6, $param, "Trying to get  the ['klsoft/yii3-cms']['auth']['minPasswordLength'] parameter.");
+        $this->assertSame(8, $param, "Trying to get  the ['klsoft/yii3-cms']['auth']['minPasswordLength'] parameter.");
+        $param = $authParam['minNumberOfUppercaseLettersInPassword'];
+        $this->assertSame(1, $param, "Trying to get  the ['klsoft/yii3-cms']['auth']['minNumberOfUppercaseLettersInPassword'] parameter.");
+        $param = $authParam['minNumberOfLowercaseLettersInPassword'];
+        $this->assertSame(1, $param, "Trying to get  the ['klsoft/yii3-cms']['auth']['minNumberOfLowercaseLettersInPassword'] parameter.");
+        $param = $authParam['minNumberOfDigitsInPassword'];
+        $this->assertSame(1, $param, "Trying to get  the ['klsoft/yii3-cms']['auth']['minNumberOfDigitsInPassword'] parameter.");
+        $param = $authParam['minNumberOfSpecialCharactersInPassword'];
+        $this->assertSame(1, $param, "Trying to get  the ['klsoft/yii3-cms']['auth']['minNumberOfSpecialCharactersInPassword'] parameter.");
         $param = $authParam['messagesPath'];
         $this->assertNotNull($param, "Trying to get  the ['klsoft/yii3-cms']['auth']['messagesPath'] parameter.");
     }
